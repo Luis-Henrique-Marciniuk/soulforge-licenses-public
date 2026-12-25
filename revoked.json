@@ -1,0 +1,10 @@
+{
+    "schemaVersion":  1,
+    "product":  "soulforge",
+    "updatedAt":  "2026-12-25T18:58:43Z",
+    "revoked":  [
+
+                ],
+    "alg":  "RS256",
+    "signature":  "ZCPuH2wsSdVFB6NzOTmYyaLhuR81JEXO1GHDSdp0U/nCpCaybntzrhY1O7m+QRU91ol8NJEASSHLWalwgd9qjyTYgicGIXE0M21wtUgzZveJFWY/qS7nArHlNhcWVzF4ycRTH4xlD5Sy58f31vPpPgwwq1OVv39TA7hkAhLSYM+vqwNJCxTHhpSvWIVNhDHFmvgtjwa3KJ4kedjkuz8xT+a8JvxVISekt1GOHY4k3ltH2t7BBFmdttZq8Keu/ZJutf8mR3eyNTWsLeSKu8jVXwhb23EO7iSFP75iCzShNGa7aEL8oJZdg1wdAJn30qJYwLTvSBzlH6JOrYcGQ/zpDw=="
+}

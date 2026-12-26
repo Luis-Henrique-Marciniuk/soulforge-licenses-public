@@ -1,0 +1,12 @@
+{
+    "schemaVersion":  1,
+    "product":  "soulforge",
+    "licenseId":  "sf-monthly-20261226-a2ec7a08",
+    "plan":  "monthly",
+    "issuedAt":  "2026-12-26T14:34:48Z",
+    "expiresAt":  "2027-01-25T14:34:48Z",
+    "status":  "active",
+    "licenseKeyHash":  "a2ec7a08ff85618f570cfbfbd222d46068e5170eaedfefd47fc9258499659e6f",
+    "alg":  "RS256",
+    "signature":  "IH6fo74I3zxfh2tsECqyirc618Ntlk03bYeDw0VJwExS4DFKheO93YB1DCee5FBrlmGPAEKvx8Fkfb4vmaP1GxMnBQ+v560bQxUpZBNV8JvUGSVOxOF0wUBgSdy/ZTYhdaYF4MBpvlWPHCaMqFblvvkx0hWxzTqBKYk3Q89EL0VbjuMFQVP9cWYta3ie6NrcBXFp64uSKLGbZOMy/9eUQuvdWBuk4uC10684n+k89mOuHIaYLDaY5hgsSny83lEPjaUKsPO2OMOqmfFrby9lDG8fc7VCrxdV2/+Uqu+JqifA5rc/k4AELnXkQTsoA83KvrIXhjcW15zxVITPYX2VaQ=="
+}

@@ -1,27 +1,10 @@
 {
     "schemaVersion":  1,
     "product":  "soulforge",
-    "updatedAt":  "2026-12-28T20:11:55Z",
+    "updatedAt":  "2026-12-30T04:04:18Z",
     "revoked":  [
-                    {
-                        "licenseKeyHash":  "47df5c57de41bfe2d679284d7166a0d34e86486f179ebc522fdcd19db6d16c75",
-                        "licenseId":  "sf-monthly-20261226-47df5c57",
-                        "revokedAt":  "2026-12-26T15:06:07Z",
-                        "reason":  "revoked-by-owner"
-                    },
-                    {
-                        "licenseKeyHash":  "a7b04d344c1b6ed0db62b0f91ccfa3b15278228098701e6214167760a52c7d5c",
-                        "licenseId":  "sf-trial-20261225-a7b04d34",
-                        "revokedAt":  "2026-12-26T14:38:00Z",
-                        "reason":  "revoked-by-owner"
-                    },
-                    {
-                        "licenseKeyHash":  "ff346811c7a0e0d8e5406c60556024d80bebbaf1a304d65d47b28a3dd4b5bf8d",
-                        "licenseId":  "sf-trial-20261227-ff346811",
-                        "revokedAt":  "2026-12-28T20:11:55Z",
-                        "reason":  "revoked-by-owner"
-                    }
+
                 ],
     "alg":  "RS256",
-    "signature":  "EGahg/uiA42tvg2pX6oRQezroKfEP05Za2tdoMnXn3j3oQUN8Omi5eo9786eFNkzZjweCYhRuMPHgyHfoAaIiFM++8wkb0kTCAs3BcWBHpYnV/Dp5XYfaGZ+oU+nArj9HTgEwd42qWr/7LWWnTD37BtsitZYB0Gl4gmk25h8YbtcDeydCihUotLTholb6l2Gh8M1ojRBUMTovVhXp5Ibs1oVeDDsRtvxjhKjPCaBx0eCf/cKjXXlwQp80MSg6TQJfw1vQl/++dSA3ElM96DXw7jQFiNCPY7pinaDsuVxsJxv51OG4MCY6wd6+yEeTGZQNGiMqFuEMhpq+5cT0RPM8Q=="
+    "signature":  "Zi51bu6t2P1zpFgqaHjb9gSHMKxSFLI6OsG25s+xNIrmxgHveV/GKC6IAQgXAbOrPCf0o295n4dLg4+rD9WHjUN7U3Jf4McBd4xTt8prA14tY9jfdrzz7GbqL6PrcAFSpADTK8qM3AfPVM4hVviFMoLuXR+WH4vuQtDsnhvK+GC7SPlm1DeeYhg8VO9kMEVEWYpE0k15EN5HxkLDeX149N2FmDxdCbjKxFBISTLzrteaaDEljrVya9NNhk1lR2VogWDUXMBwsOujH+z/IdwDcRbhy1F46/hiPDARuvMsXDk3wjevMPtcisYCNhR0WsxXtweUVuzOaymRuEQfauDgWQ=="
 }
